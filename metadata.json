@@ -1,0 +1,8 @@
+{
+  "name": "Ethereal Dreams Marketplace",
+  "description": "A high-integrity, multi-million-dollar digital asset infrastructure for minting, trading, and governing AI-generated Dream NFTs, featuring real-time settlement and agentic intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
